@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Offered by: FS ISE](https://img.shields.io/badge/Offered%20by-FS%20ISE-blue)](https://fs-ise.github.io/literature-review-seminar/)
+[![Offered by: FS/ISE](https://img.shields.io/badge/Offered%20by-FS%2FISE-blue)](https://fs-ise.github.io/literature-review-seminar/)
 [![DOI](https://zenodo.org/badge/741438884.svg)](https://doi.org/10.5281/zenodo.13893025)
 [![Spelling Check](https://github.com/fs-ise/literature-review-seminar/actions/workflows/spelling.yml/badge.svg)](https://github.com/fs-ise/literature-review-seminar/actions/workflows/spelling.yml)
 ![Links Fix](https://github.com/fs-ise/literature-review-seminar/actions/workflows/links_fix.yml/badge.svg)

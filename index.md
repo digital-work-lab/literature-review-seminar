@@ -27,13 +27,13 @@ permalink: /
 
 <!-- ![Course Status](https://img.shields.io/badge/Current%20course-Winter%20semester%202024/25-yellow) -->
 ![Course Status](https://img.shields.io/badge/Current%20course-Winter%20semester%202025-green)<!-- ![Course Status](https://img.shields.io/badge/Upcoming%20course-Winter%20semester%202025/26-green) --><br>
-[![Level](https://img.shields.io/badge/Level-Master%20|%20PhD-blue)](https://digital-work-lab.github.io/literature-review-seminar/docs/syllabus.html)
-[![Degree Program](https://img.shields.io/badge/Degree%20Program-WI%20|%20ISM%20|%20etc.-blue)](https://digital-work-lab.github.io/literature-review-seminar/docs/syllabus.html)
+[![Level](https://img.shields.io/badge/Level-Master%20|%20PhD-blue)](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)
+[![Degree Program](https://img.shields.io/badge/Degree%20Program-WI%20|%20ISM%20|%20etc.-blue)](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)
 ![Workload](https://img.shields.io/badge/Work%20load-90h%20(3%20ECTS)-blue)<br>
-[![Topic](https://img.shields.io/badge/Topics-Open%20topic%20&%20Literature%20review%20methods-blue)](https://digital-work-lab.github.io/literature-review-seminar/docs/syllabus.html)
-[![Format](https://img.shields.io/badge/Format-In%20person%20sessions%20&%20individual%20work-blue)](https://digital-work-lab.github.io/digital-work-lecture/docs/syllabus.html)<br>
-<!-- ![Offered by: FS ISE](https://img.shields.io/badge/Offered%20by-FS%20ISE-blue) -->
-[![Evaluations](https://img.shields.io/badge/Rating-★★★★★%20({{ average_of_averages_rounded }}%20/%205)-yellow)](https://digital-work-lab.github.io/literature-review-seminar/docs/evaluations.html)
+[![Topic](https://img.shields.io/badge/Topics-Open%20topic%20&%20Literature%20review%20methods-blue)](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)
+[![Format](https://img.shields.io/badge/Format-In%20person%20sessions%20&%20individual%20work-blue)](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)<br>
+<!-- ![Offered by: FS/ISE](https://img.shields.io/badge/Offered%20by-FS%2FISE-blue) -->
+[![Evaluations](https://img.shields.io/badge/Rating-★★★★★%20({{ average_of_averages_rounded }}%20/%205)-yellow)](https://fs-ise.github.io/literature-review-seminar/docs/evaluations.html)
 ![Completion](https://img.shields.io/badge/Enrollment-{{ total_students }}%20students-green)
 ![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-green.svg)
 
