@@ -1,0 +1,36 @@
+# Title slide; a deck can set its own institute or disable the QR code (qr-code: false).
+author: "Prof. Dr. Gerit Wagner"
+institute: "Management Department<br>Frankfurt School of Finance & Management"
+qr-code: ../assets/qr-literature-review-seminar.png
+
+format:
+  revealjs:
+    # Marp (markdown-it) converts single newlines to line breaks, allows lists directly
+    # after a paragraph, and keeps HTML blocks as raw HTML.
+    from: markdown+hard_line_breaks+lists_without_preceding_blankline-markdown_in_html_blocks-native_divs
+    # Natural table column widths (as in Marp), not derived from the "---" separator lengths
+    columns: 10000
+    theme: [default, ../assets/reveal.scss]
+    width: 1600
+    height: 900
+    lazy-load: true
+    slide-number: true
+    include-before-body: ../assets/header.html
+    template-partials:
+      - ../assets/title-slide.html
+    css:
+      - ../assets/frankfurt.css
+      - ../assets/slides.css
+    # Keep image URLs without file extension (e.g., shields.io badges) unchanged
+    default-image-extension: ""
+    auto-stretch: false
+    slide-level: 2
+    center: false
+    # false: headings within a slide ("### ...") must not become nested <section>s,
+    # which reveal.js would count as additional slides.
+    section-divs: false
+    link-external-newwindow: true
+    chalkboard:
+      theme: whiteboard
+      boardmarker-width: 5
+      buttons: false

@@ -1,0 +1,28 @@
+# Central course metadata (loaded by _quarto.yml and scripts/course_data.py).
+course:
+  id: lrs
+  title: The Literature Review Seminar
+  short_title: LRS
+  level: Master | Ph.D.
+  credits: 3
+repository:
+  organization: fs-ise
+  name: literature-review-seminar
+  url: https://github.com/fs-ise/literature-review-seminar
+instructor:
+  name: Prof. Dr. Gerit Wagner
+  name_no_title: Gerit Wagner
+# Teaching evaluations of past semesters (badges on index.qmd, charts on docs/evaluations.qmd).
+semesters:
+  - id: 1
+    name: WiSe 2023/24
+    participants: 6
+    evaluation_average: 5.0
+  - id: 2
+    name: SuSe 2024
+    participants: 9
+    evaluation_average: 5.0
+  - id: 3
+    name: WiSe 2024/25
+    participants: 5
+    evaluation_average: 4.9

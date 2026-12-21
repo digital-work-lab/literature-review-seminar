@@ -1,0 +1,41 @@
+/* Repository actions ("Edit this page", "Report an issue") below the page content */
+.repo-actions-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--bs-border-color, #dee2e6);
+  font-size: 0.82rem;
+  opacity: 0.72;
+}
+
+.repo-actions-bottom a {
+  color: var(--bs-secondary-color, #6c757d);
+  text-decoration: none;
+}
+
+.repo-actions-bottom a:hover,
+.repo-actions-bottom a:focus {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Carried over from the former Jekyll theme customizations (_sass/custom/custom.scss) */
+.references p {
+  margin-left: 2em;
+  text-indent: -2em;
+  text-align: justify;
+}
+
+.text-center > p {
+  text-align: center;
+}
+
+@media print {
+  .page-break {
+    visibility: hidden;
+    break-before: page;
+  }
+}

@@ -1,0 +1,39 @@
+---
+aliases:
+- ../output/2025_HWR_03_q_and_a.html
+title: "The Literature Review Seminar"
+subtitle: "Q&A"
+institute: "Information Systems and Applied Computer Sciences<br>Otto-Friedrich-Universität Bamberg"
+qr-code: false
+footer: '[♻️](https://github.com/fs-ise/literature-review-seminar/issues/new?template=Blank+issue){target="_blank"} [🛠️](https://github.com/fs-ise/literature-review-seminar/edit/main/slides/2025_HWR_03_q_and_a.qmd){target="_blank"}'
+---
+
+## Q&A
+
+- How to choose the right methodology and best guidelines to follow?
+- When is enough literature enough, can I ever stop looking?
+- How to define the Scope, How to map the contents by define categories and efficiently extract the key concepts/methods mentioned in the literature?
+- Appropriateness of use of AI tools such as Elicit? ([link](https://fs-ise.github.io/literature-review-seminar/slides/04-tools.html#/ai-genai-and-the-futures-of-literature-reviews))
+
+## Feedback
+
+![](../assets/faq.jpg){width="442px" fig-align="center" fig-alt="Questions and Feedback"}
+
+## Thank you!
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+- Thank you for participating in the seminar!
+- Reach out if there are any follow-up questions!
+
+:::
+
+::: {.column .image-column width="50%"}
+
+![](../assets/thank_you.jpg){width="500px" fig-alt="Thank you"}
+
+:::
+
+::::

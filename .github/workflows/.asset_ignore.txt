@@ -1,7 +1,5 @@
 assets/retrieval-matrix.pptx
 assets/search-query.pptx
-assets/template/background.jpg
-assets/template/theme.css
 assets/concept-map.pptx
 assets/gerit_wagner.jpg
 assets/deductive-inductive.pptx

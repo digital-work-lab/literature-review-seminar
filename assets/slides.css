@@ -1,0 +1,109 @@
+/* Course-specific slide styles (carried over from the former Marp theme and decks). */
+
+/* Lists are block-level as in Marp (reveal.js uses inline-block, which places
+   consecutive lists side by side). */
+.reveal .slides ol,
+.reveal .slides ul {
+  display: block;
+}
+
+.reveal .slides li > p {
+  margin: 0.2em 0;
+}
+
+.reveal .slides h3 {
+  margin-top: 1em;
+}
+
+/* Blockquotes are used as footnotes on the slides. */
+.reveal .slides blockquote {
+  width: auto;
+  margin: 1.2em 0 0;
+  font-size: 70%;
+  box-shadow: none;
+}
+
+.reveal .slides blockquote p {
+  margin: 0.3em 0;
+}
+
+/* Icons that mark tasks, questions, and discussions. */
+.reveal .slides img.icon {
+  display: inline;
+  height: 1.2em;
+  width: auto;
+  margin: 0;
+  vertical-align: -0.2em;
+}
+
+/* Symbols and badges in tables */
+.reveal .slides table {
+  width: 100%;
+  font-size: 0.8em;
+}
+
+.reveal .slides table img {
+  margin: 0;
+  vertical-align: middle;
+}
+
+/* Marp split backgrounds (![bg right:N%]) are rendered as an image column:
+   the text stays at the top, the image is centered vertically. */
+.reveal .columns:has(> .column.image-column) {
+  display: flex;
+  align-items: stretch;
+  gap: 1.2em;
+}
+
+/* Align the first line with slides without columns. */
+.reveal .columns > .column > :first-child {
+  margin-top: 0;
+}
+
+.reveal .column.image-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.reveal .column.image-column img {
+  max-width: 100%;
+  max-height: 680px;
+  object-fit: contain;
+  margin: 0;
+}
+
+/* Reference slides: hanging indent for each reference. */
+.reveal .slides section.hanging-indent {
+  font-size: 0.8em;
+}
+
+.reveal .slides section.hanging-indent p {
+  padding-left: 36px;
+  text-indent: -36px;
+}
+
+/* Compact reference list on a content slide */
+.reveal .slides .references {
+  font-size: 0.6em;
+  margin: 0.3em 0 0.9em 4em;
+}
+
+.reveal .slides .references p {
+  text-indent: -1.5em;
+  padding-left: 1.5em;
+  margin: 0.5em 0;
+}
+
+/* Title slide: institute and QR code to the course website */
+.reveal section#title-slide .institute {
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 0.2em;
+}
+
+.reveal section#title-slide .title-qr {
+  width: 150px;
+  margin-top: 1em;
+}

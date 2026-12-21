@@ -1,65 +1,68 @@
-UID := $(shell id -u)
-GID := $(shell id -g)
-LANG := "en_CA.UTF-8"
+QUARTO ?= quarto
+PYTHON ?= python3
+DOCKER_IMAGE ?= literature-review-seminar-decktape
+# Number of slide decks exported to PDF at the same time
+PDF_JOBS ?= 4
 
-LATEX_REF_DOC = --template /assets/basic.tex
+SITE_DIR := _site
+PDF_HTML_DIR := _pdf-tmp
+PDF_DIR := .build/pdf
+PDF_HTML_STAMP := .build/pdf-html.stamp
+DECKTAPE_STAMP := .build/decktape-image.stamp
 
-PANDOC_CALL = docker run --rm \
-	--volume "`pwd`:/data" \
-	--volume "$(shell readlink -f ./assets)":/assets/ \
-	--user $(shell id -u):$(shell id -g) \
-	pandoc/ubuntu-latex
+SLIDES_QMD := $(wildcard slides/*.qmd)
+SLIDES_PDF := $(patsubst slides/%.qmd,$(PDF_DIR)/%.pdf,$(SLIDES_QMD))
+SLIDES_DEPS := _quarto.yml _quarto-pdf.yml course.yml slides/_metadata.yml scripts/decktape.sh \
+	$(wildcard assets/*.css assets/*.scss assets/*.html)
 
-SLIDES_LIST := $(patsubst slides/%.md,%,$(wildcard slides/[0-9][0-9]*.md))
+# Do not keep incomplete PDFs when a step fails
+.DELETE_ON_ERROR:
 
-ifeq ($(CI),true)
-	MARP_CMD = marp
-	MARP_ARGS = --allow-local-files --theme-set assets/template/theme.css --pdf --pdf-option="--no-sandbox" --pdf-option="--disable-dev-shm-usage"
-else
-	MARP_CMD = docker run --rm --init \
-		-v "$(shell pwd)":/home/marp/app/ \
-		-v "$(shell pwd)/assets":/home/marp/app/assets \
-		-v "$(shell pwd)/material":/home/marp/app/material \
-		-e LANG=$(LANG) \
-		-e MARP_USER=$(UID):$(GID) \
-		marpteam/marp-cli:v4.1.2
-	MARP_ARGS = /home/marp/app/$< --theme-set assets/template/theme.css --pdf --allow-local-files --pdf-option="--no-sandbox" --pdf-option="--disable-dev-shm-usage" -o /home/marp/app/$@
-endif
+.PHONY: help all site pdfs test clean
 
-# Define a rule to build all slides
-slides: lecture_slides lecture_slides_pdfs
+help:
+	@echo "Targets: all (site and slide PDFs), site, pdfs, test, clean"
 
-# convert_pdfs
+# Website, slides, and slide PDFs.
+# Rendering the site empties $(SITE_DIR), so the PDFs are added afterwards.
+all:
+	$(MAKE) site
+	$(MAKE) --jobs=$(PDF_JOBS) pdfs
+	cp $(SLIDES_PDF) $(SITE_DIR)/slides/
+	mkdir -p $(SITE_DIR)/output
+	@# Former URLs of the Marp PDFs
+	cp $(SLIDES_PDF) $(SITE_DIR)/output/
 
-lecture_slides: $(addprefix output/,$(addsuffix .html,$(SLIDES_LIST)))
+site:
+	$(QUARTO) render
 
-lecture_slides_pdfs: $(addprefix output/,$(addsuffix .pdf,$(SLIDES_LIST)))
+# Slide PDFs (require Docker)
+pdfs: $(SLIDES_PDF)
 
-# convert_pdfs:
-# 	python scripts/html_to_pdf.py
+# All decks are rendered once; only the export to PDF runs in parallel.
+$(PDF_HTML_STAMP): $(SLIDES_QMD) $(SLIDES_DEPS)
+	$(QUARTO) render slides --profile pdf --output-dir "$(abspath $(PDF_HTML_DIR))"
+	@mkdir -p "$(dir $@)"
+	@touch "$@"
 
-# Define a pattern rule for building a slide
-output/%.html: slides/%.md assets/template/theme.css
-ifeq ($(CI),true)
-	marp $< --theme-set assets/template/theme.css --html --allow-local-files -o $@
-else
-	docker run --rm --init -v "$(PWD)":/home/marp/app/ \
-		-e LANG=${LANG} -e MARP_USER="${UID}:${GID}" \
-		marpteam/marp-cli:v4.1.2 $< \
-		--theme-set assets/template/theme.css \
-		--html --allow-local-files -o $@
-endif
+$(DECKTAPE_STAMP): Dockerfile
+	docker build --tag $(DOCKER_IMAGE) .
+	@mkdir -p "$(dir $@)"
+	@touch "$@"
 
-# Define a pattern rule for building a slide
-# output/%.pdf: %.md assets/template/theme.css
-# 	docker run --rm --init -v "$(PWD)":/home/marp/app/ -e LANG=${LANG} -e MARP_USER="${UID}:${GID}" marpteam/marp-cli:v4.1.2 $< --theme-set assets/template/theme.css --pdf --allow-local-files -o $@
+$(PDF_DIR)/%.pdf: slides/%.qmd $(SLIDES_DEPS) | $(PDF_HTML_STAMP) $(DECKTAPE_STAMP)
+	@# Created here because Docker would create it as root
+	@mkdir -p "$(dir $@)"
+	docker run --rm \
+	  --env HOST_UID="$$(id -u)" \
+	  --env HOST_GID="$$(id -g)" \
+	  --volume "$(CURDIR):/work" \
+	  --workdir /work \
+	  $(DOCKER_IMAGE) \
+	  ./scripts/decktape.sh "$(PDF_HTML_DIR)/slides/$*.html" "$@"
 
-# output/%.pdf: %.md assets/template/theme.css
-# 	docker run --rm --init -v "$(PWD)":/home/marp/app/ -v "$(PWD)/assets":/home/marp/app/assets -v "$(PWD)/material":/home/marp/app/material -e LANG=${LANG} -e MARP_USER="${UID}:${GID}" marpteam/marp-cli:v4.1.2 /home/marp/app/$< --theme-set /home/marp/app/assets/template/theme.css --pdf --allow-local-files -o /home/marp/app/$@
+test:
+	$(PYTHON) -m unittest discover -s tests
 
-output/%.pdf: slides/%.md assets/template/theme.css
-ifeq ($(CI),true)
-	$(MARP_CMD) $< $(MARP_ARGS) -o $@
-else
-	$(MARP_CMD) $(MARP_ARGS)
-endif
+clean:
+	rm -rf $(SITE_DIR) $(PDF_HTML_DIR) .build .quarto

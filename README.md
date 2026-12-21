@@ -22,6 +22,26 @@ You can find more information on the following pages:
 - [Syllabus](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)
 - [Teaching notes](https://fs-ise.github.io/literature-review-seminar/docs/teaching_notes.html)
 
+## Building the materials
+
+The website and slides are built with [Quarto](https://quarto.org/).
+Teaching evaluations (badges and charts) are maintained in `course.yml`.
+
+```sh
+pip install -r requirements.txt
+
+# Preview the website and slides
+quarto preview
+
+# Render the website to _site/
+make site
+
+# Render the website and slide PDFs (requires Docker)
+make all
+```
+
+Slides are in `slides/`, and pages and teaching notes are in `docs/`.
+
 ## Citation
 
 Wagner, G. (2024). The Literature Review Seminar. Zenodo. https://doi.org/10.5281/zenodo.13893025

@@ -1,0 +1,199 @@
+---
+aliases:
+- ../output/00-orga_2025_idis.html
+title: "The Literature Review Seminar"
+subtitle: "PhD Courses<br>International Doctoral Network in Information Systems (IDIS)"
+institute: "Information Systems and Applied Computer Sciences<br>Otto-Friedrich-Universität Bamberg"
+qr-code: false
+footer: '[♻️](https://github.com/fs-ise/literature-review-seminar/issues/new?template=Blank+issue){target="_blank"} [🛠️](https://github.com/fs-ise/literature-review-seminar/edit/main/slides/00-orga_2025_idis.qmd){target="_blank"}'
+---
+
+## Prior knowledge of literature reviews, topics, and expectations
+
+- What is your topic and research question for this seminar?
+- What are your expectations for the seminar?
+- Did you work on a literature review before?
+
+Please create a name tag with your topic to facilitate our discussions.
+
+## Your instructor: Prof. Dr. Gerit Wagner
+
+:::: {.columns}
+
+::: {.column width="75%"}
+
+Sustained **fascination** for literature reviews for 10+ years:
+
+- 2014-2018: **Dissertation** on the scientific impact of literature reviews
+- 2020-2022: Postdoctoral fellowship at HEC Montréal (Canada):
+
+    - Worked with **Guy Paré**, Ph.D., a frequent co-author and mentor, who served as a Senior Editor for Literature Reviews at JAIS
+    - Served as a TA for the **literature review seminar** for Ph.D. students at five universities in Montréal
+
+- 2022-2024: Professor of Information Systems at Otto-Friedrich-Universität Bamberg
+
+    - Started offering the **Literature Review Seminar**
+
+- I have **published 20 papers related to literature reviews** (out of 30)
+- I am the lead developer of **CoLRev**, a Python tool for literature reviews
+
+:::
+
+::: {.column .image-column width="25%"}
+
+![](../assets/OA6A2695.jpg){width="375px" fig-alt="Portrait of Gerit Wagner"}
+
+:::
+
+::::
+
+## Why literature reviews are exciting (I)
+
+Literature reviews are essential to respond to key trends:
+
+- The rapid growing volume and variety of research output:
+
+  - Over 2 million new papers per year
+  - Over 600 guidelines for different research methods (see EQUATOR network)
+
+- The need to demonstrate novelty of contributions and avoid reinventing the wheel
+- The need to exercise critical judgment of prior research
+
+<!-- TODO: show "scholarly sophistication", "to the best of our knowledge, this is new..."  -->
+
+In the future, the ability to synthesize, organize, and critically assess prior research will become even more essential.
+
+## Why literature reviews are exciting (II)
+
+<!-- Literature reviews can make a variety of original contributions, ranging from  -->
+
+Literature reviews can make theoretical contributions that could never be accomplished in an individual study.
+
+Example: Media Synchronicity Theory (Dennis et al. 2006)
+
+<!--![](../assets/word-cloud-literature-review-terms.png){width="438px" fig-alt="Word cloud of terms for literature reviews"}-->
+
+![](../assets/media_synchronicity_theory.png){width="1010px" fig-align="center" fig-alt="Media Synchronicity Theory"}
+
+<!--
+## Example: Review of the IS Success model (Petter et al. 2008)
+
+![](../assets/Petter2008.png){width="562px" fig-align="center" fig-alt="IS success model (Petter et al. 2008)"}
+-->
+
+## Why literature reviews are exciting (III)
+
+:::: {.columns}
+
+::: {.column width="60%"}
+
+Meta-analyses and qualitative systematic reviews can be used to aggregate the empirical evidence across studies. They are at the top of the **hierarchy of evidence**. For **practitioners** and **policy makers**, meta-analyses can be an authoritative source of evidence:
+
+ <!-- In healthcare, the hierarchy of evidence (on the right) is an integral part for *evidence-based practice*. There are similar examples in education (Hattie) -->
+
+- The Cochrane Reviews (public health)
+- The Campbell Collaboration (social policy, and criminal justice)
+- Visible learning: A synthesis of over 800 meta-analyses relating to achievement (Hattie 2008)
+
+<!--
+- Time-series minimum-wage studies: a meta-analysis (Card and Krueger, 1995)
+- Job satisfaction and job performance: A meta-analysis (Iaffaldano and Muchinsky 1985)
+-->
+
+For **researchers**, meta-analyses and systematic reviews may indicate areas where empirical evidence is inconclusive.
+
+Meta-analyses are able to address common errors that cannot be eliminated in empirical studies (e.g., measurement error or publication bias).
+
+<!-- TODO : add the hierarchy of evidence (compare to IS where practitioners may often use practitioner journal/opinion papers) -->
+
+:::
+
+::: {.column .image-column width="40%"}
+
+![](../assets/hierarchy-of-evidence.png){width="625px" fig-alt="Hierarchy of evidence"}
+
+:::
+
+::::
+
+## Why literature reviews are exciting (IV)
+
+Literature reviews can have a profound impact (e.g., Vial 2019 is cited 2,000 times per year)
+
+![](../assets/vial_scholar.png){width="1125px" fig-align="center" fig-alt="Citations of Vial (2019) on Google Scholar"}
+
+## Why literature reviews are exciting (V)
+
+There are many open challenges, such as
+
+  - Considering differences and synergies between disciplines in the design of methods and tools,
+  - Design of LR software to manage data, AI, and collaboration,
+  - Coping with massive input and addressing urgent demands (e.g., [COVID reviews](https://github.com/greenelab/covid19-review))
+
+## Learning objectives
+
+Acquire a broad understanding of
+
+- the **goals** and types of literature reviews
+- the **steps** of the process
+- the **qualities** of a good review paper
+- the **tools** available
+
+### Possible outcomes
+
+- Review protocol (draft in two weeks, completed protocol in 2 months)
+- Literature review section (between 3-6 months)
+- Standalone review paper (full draft in 6-12 months)
+
+<!--
+- A **review protocol** applying this understanding and a short **presentation**
+- [Criteria and resources](https://fs-ise.github.io/literature-review-seminar/docs/protocol.html) are available online
+- Dates for submission and presentation: see [outline](https://fs-ise.github.io/literature-review-seminar/#seminar-paper)
+-->
+
+<!--![](../assets/evaluation_results.png){width="500px" fig-alt="Evaluation results"}-->
+
+<!--
+## We value your feedback and suggestions
+
+We encourage you to share your feedback and suggestions on our teaching materials. You can find the following links in the footer of each slide:
+
+<br>
+
+<a href="https://github.com/fs-ise/literature-review-seminar/issues/new" target="_blank"> ♻️ </a> Provide feedback by submitting an issue
+<a href="https://github.com/fs-ise/literature-review-seminar/edit/main/slides/00-orga.qmd" target="_blank"> 🛠️ </a> Suggest specific changes by directly modifying the content
+
+<br>
+
+Your feedback plays a crucial role in helping us align with our core goals of **impact in research, teaching, and practice**. By contributing your suggestions, you help us further our commitment to **rigor**, **openness** and **participation**. Together, we can continuously enhance our work by contributing to **continuous learning** and collaboration across our community.
+
+Visit this <a href="https://fs-ise.github.io/handbook/management/statement.html" target="_blank">page</a> to learn more about our goals:  🚀 🛠️ ♻️ 🙏 🧑‍🎓️ .
+-->
+
+## Administration and Materials
+
+Contact: gerit.wagner@uni-bamberg.de
+
+Consultation hours: via [Calendly](https://calendly.com/gerit-wagner/30min?month=2023-10)
+
+Materials are available [online](https://fs-ise.github.io/literature-review-seminar/2025_IDIS/):
+
+Slides
+- Presentation slides will be made available for download.
+
+Literature
+- Literature and complementary materials are listed at the end of each lecture.
+- Reading of complementary materials depends on your interest and ambition.
+
+Acknowledgement:
+- Guy Paré: the materials are largely based on his literature review seminar.
+
+## References {.hanging-indent}
+
+Dennis, A. R., Fuller, R. M., & Valacich, J. S. (2008). Media, tasks, and communication processes: A theory of media synchronicity. *MIS Quarterly*, 32(3), 575-600. doi:[10.2307/25148857](https://www.jstor.org/stable/25148857)
+
+Petter, S., DeLone, W., & McLean, E. (2008). Measuring information systems success: models, dimensions, measures, and interrelationships. *European Journal of Information Systems*, 17(3), 236-263. doi:[10.1057/ejis.2008.15](https://link.springer.com/article/10.1057/ejis.2008.15)
+
+Rando, H. M., Greene, C. S., Robson, M. P., Boca, S. M., Wellhausen, N., Lordan, R., ... & COVID-19 Review Consortium. (2021). SARS-CoV-2 and COVID-19: An evolving review of diagnostics and therapeutics. Manubot. [link](https://greenelab.github.io/covid19-review/v/32afa309f69f0466a91acec5d0df3151fe4d61b5/)
+
+Vial, G. (2019). Understanding digital transformation: A review and a research agenda. *The Journal of Strategic Information Systems*, 28(2), 118-144. doi:[10.1016/j.jsis.2019.01.003](https://www.sciencedirect.com/science/article/pii/S0963868717302196)

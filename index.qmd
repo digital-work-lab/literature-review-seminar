@@ -1,0 +1,103 @@
+---
+title: "The Literature Review Seminar"
+---
+
+```{python}
+#| echo: false
+from IPython.display import Markdown
+
+from scripts.course_data import evaluation_badges
+```
+
+<!-- ![Course Status](https://img.shields.io/badge/Current%20course-Winter%20semester%202024/25-yellow) -->
+![Course Status](https://img.shields.io/badge/Current%20course-Winter%20semester%202025-green)<!-- ![Course Status](https://img.shields.io/badge/Upcoming%20course-Winter%20semester%202025/26-green) --><br>
+[![Level](https://img.shields.io/badge/Level-Master%20|%20PhD-blue)](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)
+[![Degree Program](https://img.shields.io/badge/Degree%20Program-WI%20|%20ISM%20|%20etc.-blue)](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)
+![Workload](https://img.shields.io/badge/Work%20load-90h%20(3%20ECTS)-blue)<br>
+[![Topic](https://img.shields.io/badge/Topics-Open%20topic%20&%20Literature%20review%20methods-blue)](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)
+[![Format](https://img.shields.io/badge/Format-In%20person%20sessions%20&%20individual%20work-blue)](https://fs-ise.github.io/literature-review-seminar/docs/syllabus.html)<br>
+<!-- ![Offered by: FS/ISE](https://img.shields.io/badge/Offered%20by-FS%2FISE-blue) -->
+`{python} Markdown(evaluation_badges())`
+![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-green.svg)
+
+Welcome!
+The Literature Review Seminar is organized by Prof. Dr. Gerit Wagner and FS ISE.
+It is designed to equip Master's students, Ph.D. students, and researchers in Information Systems, Management, and Organizational Sciences, with the skills to leverage state-of-the-art literature review methods and tools.
+You can find all the information about the seminar in our [syllabus](docs/syllabus.qmd).
+
+## Sign up!
+
+<!--
+
+::: info
+## Info on the Upcoming Seminar
+
+In 2025, the seminar will be offered with sessions on November 7 and 14 (9.00-17.00, WE5/01.003 and WE5/4.003). Please **register by October 30**.
+:::
+
+-->
+
+- To sign up, [e-mail](mailto:gerit.wagner@uni-bamberg.de) me and suggest a review topic you are interested in.
+- The seminar is taught in two full-day sessions organized by FS ISE.
+- It is open to participants from other departments and universities.
+- There are no registration fees.
+
+<!-- 
+::: info
+**Info** Registration deadline: October 19th, 2024.
+We are currently updating the content for the upcoming winter semester (2024/25). You can find the dates and times for the sessions in the table below.
+:::
+-->
+
+## Goals
+
+The seminar starts with **two days** in which we cover four key areas:
+
+1. **Goals** We start by differentiating various review forms and their objectives, understanding the nuances and dimensions of each type.
+2. **Steps** We focus on the generic steps of the literature review process, emphasizing the importance of methodological choices in searching, screening, and analyzing.
+3. **Qualities** We discuss the diverse qualities of literature reviews, from methodological rigor to theoretical contributions, and evaluate them for different types of reviews.
+4. **Tools** We familiarize ourselves with tools that support literature review processes, including traditional and emerging technologies like generative AI, and discuss the selection of appropriate tools for different methodologies.
+
+Introductory literature is available for [goals and steps (day 1)](docs/day_1.qmd) and [qualities and tools (day 2)](docs/day_2.qmd).
+
+## Outline
+
+|            | Session                                | Date and Time              | Location    |
+| ---------- | -------------------------------------- | ---------------------------| ----------- |
+| Session 1  | [Goals and steps](docs/day_1.qmd)     | November 7, 8.15-16.45     | WE5 01.004  |
+| Session 2  | [Qualities and tools](docs/day_2.qmd) | November 14, 8.15-16.45    | WE5 04.003  |
+
+<!-- 
+| Semester | Date and location | Status |
+--- |--- |--- |--- |
+Winter 2024/25 | October 26 and November 2, 8.00-16.00, WE5/02.020 | In preparation |
+Summer 2024 | May 10 and 17 | Completed |
+Winter 2023/24 | October 27 and November 3 | Completed |
+-->
+
+## Seminar paper
+
+Participants are expected to select a topic of their choice (**open-topic**) and work on a review project
+
+- Master's students can [write and present a review protocol](docs/protocol.qmd) to complete the seminar and 3 ECTS.
+- Doctoral students and external participants can use the seminar to develop a review paper.
+- All participants are invited to [meet me](https://calendly.com/gerit-wagner/30min) to discuss and polish their review.
+
+| Deliverable      | Date                                                                                                                           |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Submission       | January 12, 2026 (see [vc submission](https://vc.uni-bamberg.de/mod/assign/view.php?id=2088403))                               |
+| Presentation     | January 20, 2026 (14.00-16.00,  ISM-Labor WE5/1.094) (see [vc](https://vc.uni-bamberg.de/course/view.php?id=76111) for groups and slide upload)              |
+
+## Instructor
+
+<img src="assets/gerit_wagner.jpg" alt="Gerit Wagner (Foto: Tim Kipphan)" style="height: 220px; float: left; padding-right: 10px;">
+
+**Gerit Wagner**  
+*Professor of Information Systems*<br>
+*Management Department, Frankfurt School of Finance & Management*<br>
+*Literature Review Seminar organized by FS ISE*
+
+My name is Gerit Wagner, and I am your instructor. I have worked extensively in this area, and I love to share my excitement for a variety of literature review topics, types, methods, and tools.
+You can read more about my work [here](docs/syllabus.qmd#instructor).
+
+<br style="clear:both">

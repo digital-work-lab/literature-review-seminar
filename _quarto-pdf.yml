@@ -1,0 +1,14 @@
+# Profile for the slide PDFs (see Makefile)
+format:
+  revealjs:
+    pdf-separate-fragments: false
+    menu: false
+    chalkboard: false
+    # The footer only contains edit links, which are not useful in the PDF.
+    # Ligatures (e.g., "ft") would make words like "often" unsearchable in the PDF.
+    include-in-header:
+      - text: |
+          <style>
+          .reveal .footer { display: none !important; }
+          .reveal { font-variant-ligatures: none; }
+          </style>

@@ -9,6 +9,14 @@ matrix:
       output: wordlist.dic
       encoding: utf-8
     pipeline:
+      # Quarto syntax: skip YAML front matter and attribute blocks such as {width="500px"}
+      - pyspelling.filters.context:
+          context_visible_first: true
+          delimiters:
+            - open: '(?s)\A---[ \t]*\n'
+              close: '\n---[ \t]*\n'
+            - open: '\{'
+              close: '\}'
       - pyspelling.filters.markdown:
           markdown_extensions:
             - markdown.extensions.extra
@@ -24,6 +32,7 @@ matrix:
             - 'htmlcontent'
     sources:
       - '*.md'
+      - '*.qmd'
       - 'docs/**/*.md'
-      - 'slides/**/*.md'
-      - 'teaching_notes/**/*.md'
+      - 'docs/**/*.qmd'
+      - 'slides/**/*.qmd'

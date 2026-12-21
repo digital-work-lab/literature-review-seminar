@@ -1,7 +1,0 @@
-{
-  "semesters": [
-    { "ID": 3, "name": "WiSe 2024/25", "participants": 5, "evaluation_average": 4.9 },
-    { "ID": 2, "name": "SuSe 2024", "participants": 9, "evaluation_average": 5.0 },
-    { "ID": 1, "name": "WiSe 2023/24", "participants": 6, "evaluation_average": 5.0 }
-  ]
-}

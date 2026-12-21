@@ -1,0 +1,94 @@
+project:
+  type: website
+  output-dir: _site
+  execute-dir: project
+  render:
+    - index.qmd
+    - docs/*.qmd
+    - slides/*.qmd
+  resources:
+    - assets/
+    - "!assets/*.html" # templates
+    - exercises/
+    - favicon.ico
+    - docs/grading-sheet.md
+    - docs/presentation_grading.docx
+    - docs/day_1_steps_data_LRTracker_data_extraction_fig_4.pdf
+
+metadata-files:
+  - course.yml
+
+website:
+  title: "The Literature Review Seminar"
+  description: "Website for the Literature Review Seminar (offered by Gerit Wagner)"
+  site-url: https://fs-ise.github.io/literature-review-seminar/
+  repo-url: https://github.com/fs-ise/literature-review-seminar
+  repo-actions: [edit, issue]
+  favicon: favicon.ico
+  sidebar:
+    logo: assets/images/lr-seminar.png
+    logo-alt: "The Literature Review Seminar"
+    style: docked
+    search: true
+    tools:
+      - icon: github
+        href: https://github.com/fs-ise/literature-review-seminar
+        text: Repository
+      - icon: lightbulb
+        href: https://github.com/fs-ise/literature-review-seminar/issues
+        text: Improvement
+    contents:
+      - text: Home
+        href: index.qmd
+      - text: Syllabus
+        href: docs/syllabus.qmd
+      - text: "Day 1: Goals and steps"
+        href: docs/day_1.qmd
+      - text: "Day 2: Qualities and tools"
+        href: docs/day_2.qmd
+      - text: Review Protocol
+        href: docs/protocol.qmd
+      - text: Open Consultation
+        href: docs/open-consultation.qmd
+      - text: Evaluations
+        href: docs/evaluations.qmd
+
+format:
+  html:
+    # Like kramdown (Jekyll): lists may follow a paragraph,
+    # and HTML blocks are kept as raw HTML (not parsed as Markdown).
+    from: markdown+lists_without_preceding_blankline-markdown_in_html_blocks-native_divs
+    # Natural table column widths (not derived from the length of the "---" separators)
+    columns: 10000
+    theme: cosmo
+    toc: false
+    # Keep image URLs without file extension (e.g., shields.io badges) unchanged
+    default-image-extension: ""
+    css: assets/styles.css
+    include-after-body: assets/repo-actions-bottom.html
+    link-external-newwindow: true
+    # All fs-ise sites share a domain: only links to this site are internal
+    link-external-filter: '^https?:\/\/fs-ise\.github\.io\/literature-review-seminar\/'
+    grid:
+      sidebar-width: 280px
+      body-width: 1000px
+      margin-width: 280px
+      gutter-width: 1.5rem
+
+format-links: false
+
+filters:
+  - custom-callout
+
+# Callouts carried over from the former Jekyll configuration.
+custom-callout:
+  info:
+    title: "Info"
+    icon: true
+    icon-symbol: "ℹ️"
+    color: "#e7af06"
+  feedback:
+    title: "Student feedback"
+    icon: true
+    icon-symbol: "💬"
+    color: "#2869e6"
